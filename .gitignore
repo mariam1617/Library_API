@@ -1,0 +1,80 @@
+# Visual Studio user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Oo]bj/
+[Bb]in/
+[Ll]og/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# DotCover
+*.dotCover
+
+# Azure build outputs
+*.azurepubxml
+*.publishsettings
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# Coverlet coverage
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Others
+*.cache
+*.dbmdl
+*.bak
+*.log
+*.sql
+*.ldf
+*.mdf
+*.tmp
+
+# Environment files
+.env
+
+# IIS Express
+.vs/
+*.vspscc
+*.vssscc
+*.userprefs
